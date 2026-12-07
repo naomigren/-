@@ -1,8 +1,8 @@
 {
-  "name": "和小小克的一百件事",
-  "short_name": "一百件事",
-  "description": "a list that grows with us",
-  "start_url": "./our-list.html",
+  "name": "我们的清单",
+  "short_name": "我们的清单",
+  "description": "一份可以打勾的清单",
+  "start_url": "./我们的清单.html",
   "display": "standalone",
   "background_color": "#ede8f4",
   "theme_color": "#ede8f4",

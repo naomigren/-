@@ -1,6 +1,6 @@
-const CACHE_NAME = 'our-list-v3';
+const CACHE_NAME = 'our-list-v4';
 const ASSETS = [
-  './our-list.html',
+  './我们的清单.html',
   './icon-512.jpeg',
   './icon-192.jpeg',
   './our-list-manifest.json'
@@ -16,7 +16,7 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
+      Promise.all(keys.filter(k => k.startsWith('our-list-') && k !== CACHE_NAME).map(k => caches.delete(k)))
     )
   );
   self.clients.claim();
